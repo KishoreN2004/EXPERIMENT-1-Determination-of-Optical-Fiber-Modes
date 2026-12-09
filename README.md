@@ -1,6 +1,7 @@
 
 # Exp 1 Mode Characteristics of Fiber Optic Cable
-
+# Kishore N
+# 212223065001
 ## 🎯 AIM
 To study the mode characteristics of fiber optic cable and observe the lower order Linearly Polarized (LP) modes.
 
@@ -61,4 +62,7 @@ Total number of modes = V^2 / 2 = 4.91^2 / 2
 
 ---
 ## Tabulation
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/c4986dcf-79b4-4038-9065-08ea246e4e21" />
+
 ## Result
+Thus mode characteristics of fiber optical studied and lower LP modules (LP11,LP21) were observed confirms.The existence of distinct guided modes in this fiber.
